@@ -74,3 +74,11 @@ Les balises `canonical` et le plan du site utilisent l'URL du dépôt GitHub Pag
 `https://cedriclioboyalala-star.github.io/`
 
 Si un domaine Cloudflare distinct est devenu l'adresse canonique du site, remplacer l'URL canonique et la base du `sitemap.xml` par ce domaine pour éviter les doublons d'indexation.
+
+
+### Version enrichie du 30 novembre 2026
+Les quatre pages de publication ont été approfondies avec problématiques, démarches méthodologiques, contenus scientifiques détaillés, tableaux de synthèse, limites, perspectives et sommaires internes. Les PDF, DOI et fichiers de vérification sont conservés.
+
+Pour GitHub Pages : décompresser le ZIP à la racine du dépôt `cedriclioboyalala-star.github.io`, remplacer `article1.html`, `article2.html`, `certification-aerodromes.html`, `certification-aerodromes-rdc.html`, `styles.css` et conserver les autres fichiers déjà présents. Déployer via un commit sur la branche configurée dans Pages. Vérifier les 4 pages et le rendu mobile.
+
+Important : ce ZIP est un livrable prêt à publier ; il ne déclenche pas de déploiement automatique tant qu’il n’est pas envoyé au dépôt GitHub.
